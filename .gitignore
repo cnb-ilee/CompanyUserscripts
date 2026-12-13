@@ -1,0 +1,38 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs & Temp
+*.log
+*.tmp
+~$*.docx
+
+# Node / Optional Tooling
+node_modules/
+npm-debug.log*
+
+# Secrets & Private Keys
+.env
+.env.*
+*.pem
+*.key
+*.crx
+
+# Personal study & local dev notes
+docs/ANSWERS.md
+docs/Q&A.md
+docs/QUESTION.md
+docs/README.md
+docs/TODO.md
+docs/Tampermonkey_Userscript_Installation_Guide.docx
+
+# Python test tooling
+.venv/
+__pycache__/
+.pytest_cache/
