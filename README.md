@@ -1,12 +1,21 @@
-# KwickPOS - Hide Admin Sidebar (Tampermonkey Script)
+# CompanyUserscripts
 
-A Tampermonkey userscript designed specifically for **KwickPOS** (`*.kwickpos.com`) to automatically collapse the left admin sidebar (`mylog` frame) when running in client mode, maximizing screen real estate for POS operations while providing an easy toggle button to access admin settings when needed.
+Tampermonkey userscripts that make the websites we use at work easier to use. Each script is one file in `src/`, and coworkers install it from its Greasy Fork page.
 
-> **Note:** This script is designed for use with the **[Tampermonkey](https://www.tampermonkey.net/)** extension on Google Chrome (or other Chromium-based browsers).
+> **Note:** The scripts are made for the **[Tampermonkey](https://www.tampermonkey.net/)** extension on Google Chrome (or other Chromium-based browsers).
+
+## Scripts
+
+| Script | Site | What it does |
+| :--- | :--- | :--- |
+| [`KwickPoSHideAdmin.user.js`](./src/KwickPoSHideAdmin.user.js) | KwickPOS | Collapses the left admin sidebar, with a button to show it again |
+| [`KwickPoS_POS_Access_in_NewTab.js`](./src/KwickPoS_POS_Access_in_NewTab.js) | KwickPOS | Opens POS Access in a new tab named after the merchant, instead of a pop-up |
 
 ---
 
-## Features
+## KwickPOS scripts
+
+### Features
 
 - **Automatic Collapse:** Automatically collapses the admin frame (`mylog`) to `1%` on page load, giving `99%` width to the main register window (`mywin`).
 - **One-Click Toggle Button:** Injects a compact green toggle button (`▶` / `◀`) in the top-left corner of the main window so authorized users can easily expand the admin menu (to `20%`) or collapse it again anytime.
@@ -68,7 +77,7 @@ If your KwickPOS terminal runs on a custom local IP address or local hostname, a
 ## Project Structure
 
 ```text
-KwickPosHideAdmin/
+CompanyUserscripts/
 ├── AGENTS.md                            # Instructions for AI coding agents
 ├── README.md                            # Project overview and installation guide
 ├── .gitignore                           # Git ignore rules

@@ -1,6 +1,6 @@
-# KwickPosHideAdmin — Agent Instructions
+# CompanyUserscripts — Agent Instructions
 
-Tampermonkey userscripts for KwickPOS (`*.kwickpos.com`) that automatically collapse/toggle the left admin sidebar (`mylog` frame) and open POS Access in a named new tab instead of a popup.
+Tampermonkey userscripts for websites used at work. Today all scripts target KwickPOS (`*.kwickpos.com`): one collapses/toggles the left admin sidebar (`mylog` frame), one opens POS Access in a named new tab instead of a popup. (Renamed from KwickPosHideAdmin on 2026-12-13.)
 
 ## Session handoff
 
@@ -39,5 +39,5 @@ Tampermonkey userscripts for KwickPOS (`*.kwickpos.com`) that automatically coll
 
 ## Version Control
 - Default branch: `main`
-- Remote: `origin` (`https://github.com/cnb-ilee/KwickPosHideAdmin.git`)
+- Remotes: `origin` = personal (`https://github.com/ilsun-lee/CompanyUserscripts.git`); `company` = company release repo (`https://github.com/cnb-ilee/CompanyUserscripts.git`), which only receives release snapshots made by `promote.ps1`.
 - Keep commits focused and verify `git status` before committing.
